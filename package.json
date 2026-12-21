@@ -84,7 +84,7 @@
 		"eslint-plugin-n8n-nodes-base": "^1.16.1",
 		"gulp": "^4.0.2",
 		"n8n-core": "^2.16.1",
-		"n8n-workflow": "^2.16.0",
+		"n8n-workflow": "^3.6.2",
 		"prettier": "^3.3.2",
 		"rimraf": "^5.0.5",
 		"typescript": "^5.5.3"
